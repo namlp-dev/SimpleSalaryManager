@@ -1,0 +1,13 @@
+Tạo class Staff (name, position, salary), class là lớp trừu tượng(abstract class)
+Có 3 Class thừa kế: Director, Manager, Employee
+Mỗi class có thêm các thuộc tính đặc trưng riêng.
+Thưởng(bonus) của Director = lương * 5 (bonusMultiplier)
+Thưởng của Manager = lương * 3
+Thưởng của Employee = lương * 2
+Tạo 1 mảng hoặc 1 list để chứa danh sách Staff (bao gồm Director, Manager hoặc Employee)
+
+1. Create Director
+2. Create Manager
+3. Create Employee
+4. Thực hiện bài toán đa hình đối với hàm get_bonus()
+5. Tính tổng thưởng của cả công ty
